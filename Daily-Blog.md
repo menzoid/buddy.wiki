@@ -17,7 +17,7 @@
 * No styling, need to finalise colours and font
 * Very basic seeds have been built, need to spend a good amount of time refining them
 
-#** Day 3 - Menno**
+# **Day 3 - Menno**
 
 * Less of a groundbreaking day in terms of progress but we solved some of the major challenges that this project possessed
 * With a bit of help from Sir Rikas, we managed to complete the requests, model the view, and then move onto chatrooms
