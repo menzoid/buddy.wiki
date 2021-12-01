@@ -15,3 +15,9 @@ References
 https://www.lewagon.com/blog/buying-a-domain-on-namecheap-and-pointing-it-to-heroku
 https://www.lewagon.com/blog/setting-up-a-free-ssl-certificate-on-heroku
 
+For the "optional add/edit fields" we can use from Design to Code (Stimulus - investigate much further)
+
+https://kitt.lewagon.com/camps/767/lectures/06-Projects%2F02-i18n
+
+
+
