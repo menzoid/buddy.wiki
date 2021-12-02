@@ -8,6 +8,10 @@ https://kitt.lewagon.com/knowledge/tutorials/css_color_scheme
 https://kitt.lewagon.com/knowledge/tutorials/css_fonts
 https://kitt.lewagon.com/knowledge/tutorials/css_home_page
 
+https://splidejs.com/
+https://stimulus-notification.netlify.app/
+https://github.com/stimulus-components/stimulus-components
+
 Shortcuts
 
 References
